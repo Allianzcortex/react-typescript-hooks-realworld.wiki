@@ -1,1 +1,1 @@
-Welcome to the LaraForum wiki!
+1

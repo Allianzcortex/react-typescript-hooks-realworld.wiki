@@ -1,1 +1,1 @@
-1
+1. There is no validation in frontend. The corresponding logic is in the backend and FE just throws the error out directly
